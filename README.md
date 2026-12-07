@@ -1,6 +1,6 @@
 # Machine Learning 2 Final Project: Phishing Website Detection
 
-We train classifiers that decide whether a website is phishing or legitimate, using the UCI *Phishing Websites* dataset (30 URL and page features, each coded -1/0/1). Each group member trained a different model family, and the final notebook compares them on a held-out reporting set.
+We train classifiers that decide whether a website is phishing or legitimate, using the UCI *Phishing Websites* dataset (30 URL and page features, each coded -1/0/1). Each group member trained different models, and the final notebook compares them on a held-out reporting set.
 
 
 ## Research Question and Motivation
@@ -11,7 +11,7 @@ We train classifiers that decide whether a website is phishing or legitimate, us
 
 The usual defense is a blocklist of known phishing addresses, but a site only gets on the list after someone reports it. The average phishing campaign is over in about 21 hours, so many sites do their damage before they're blocked. A machine learning classifier can flag a suspicious site the first time it sees it by looking at the traits of the site itself rather than waiting for a report.
 
-Mohammad, Thabtah, and McCluskey defined 30 such traits, covering the URL, the page content, and the domain's reputation (for example, whether the site has a valid SSL certificate or where its links point). Many kinds of models can be trained on these features, and they differ in accuracy and in how easy their decisions are to explain. We compare several model families to find the most accurate one and check whether its performance holds up on held-out data.
+Mohammad, Thabtah, and McCluskey defined 30 such traits, covering the URL, the page content, and the domain's reputation (for example, whether the site has a valid SSL certificate or where its links point). Many kinds of models can be trained on these features, and they differ in accuracy and in how easy their decisions are to explain. We compare several models to find the most accurate one and check whether its performance holds up on held-out data.
 
 
 ## Repository Contents
